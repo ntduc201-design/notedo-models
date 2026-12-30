@@ -2,7 +2,7 @@
 
 Model files that the Notedo app downloads on first use. This repository holds no app code.
 Each model belongs to its authors and is redistributed under its own licence (full texts in `licenses/`).
-The files are published as release assets (tag `models-v1`).
+The files sit at the top of this repository; the app downloads them from a fixed commit.
 
 | File | Model | Authors | Licence | Changes |
 |---|---|---|---|---|
